@@ -7,7 +7,7 @@ import { buildPageMetadata } from '../lib/seo'
 export const metadata: Metadata = buildPageMetadata({
   title: 'Achievements | MVP Nominee',
   description:
-    'Achievements and recognitions of Thulunga Basumatary, including two consecutive MVP nominations and frontend engineering milestones.',
+    'Achievements and recognitions of Thulunga Basumatary, including three consecutive MVP nominations (2024, 2025 and 2026) and frontend engineering milestones.',
   path: '/achievements',
   keywords: ['mvp nominee', 'developer achievements', 'software engineer recognition'],
 })
