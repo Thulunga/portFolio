@@ -7,9 +7,9 @@ export function Achievements() {
   const achievements = [
     {
       icon: '🏆',
-      title: 'MVP Nominee - 2x Consecutive',
-      detail: 'SOTI Inc. 2024 and 2025',
-      description: 'Nominated for Most Valuable Professional two years running - recognizing impact across product delivery, team collaboration, and technical leadership.',
+      title: 'MVP Nominee - 3x Consecutive',
+      detail: 'SOTI Inc. 2024, 2025 and 2026',
+      description: 'Nominated for Most Valuable Professional three years running - recognizing impact across product delivery, team collaboration, and technical leadership.',
       color: 'from-amber-400 to-orange-500',
     },
     {
@@ -194,7 +194,7 @@ export function Achievements() {
         >
           {[
             { value: '4+', label: 'Years at SOTI' },
-            { value: '2x', label: 'MVP Nominee' },
+            { value: '3x', label: 'MVP Nominee' },
             { value: '10+', label: 'UI Components Shipped' },
             { value: 'NIT', label: 'Calicut Graduate' },
           ].map((stat) => (

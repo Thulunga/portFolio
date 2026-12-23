@@ -7,7 +7,7 @@ import Link from 'next/link'
 export function About() {
   const stats = [
     { number: '4+', label: 'Years Experience', icon: '📅' },
-    { number: '2x', label: 'MVP Nominee', icon: '🏆' },
+    { number: '3x', label: 'MVP Nominee', icon: '🏆' },
     { number: '17K+', label: 'SOTI Customers', icon: '👥' },
   ]
 
@@ -41,7 +41,7 @@ export function About() {
             </p>
 
             <p className="text-sm sm:text-base md:text-lg text-dark-600 dark:text-dark-300 leading-relaxed">
-              Building an <strong>AG-UI-inspired agentic troubleshooting chat</strong> where frontend and backend tools stream step-by-step events into the UI with <strong>human-in-the-loop</strong> controls. Engineered performance solutions for <strong>5,000+ record data views</strong>. <strong>MVP Nominee two consecutive years</strong> (2024 and 2025).
+              Building an <strong>AG-UI-inspired agentic troubleshooting chat</strong> where frontend and backend tools stream step-by-step events into the UI with <strong>human-in-the-loop</strong> controls. Engineered performance solutions for <strong>5,000+ record data views</strong>. <strong>MVP Nominee three consecutive years</strong> (2024, 2025 and 2026).
             </p>
 
             <p className="text-sm sm:text-base md:text-lg text-dark-600 dark:text-dark-300 leading-relaxed">

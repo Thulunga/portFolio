@@ -66,7 +66,7 @@ export function Hero() {
             <motion.div variants={itemVariants}>
               <div className="flex flex-wrap gap-2 sm:gap-3">
                 <span className="inline-block bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-300 px-2 py-1 sm:px-3 rounded-full text-xs sm:text-sm font-medium">
-                  ⭐ MVP Nominee 2x
+                  ⭐ MVP Nominee 3x
                 </span>
                 <span className="inline-block bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-300 px-2 py-1 sm:px-3 rounded-full text-xs sm:text-sm font-medium">
                   🎓 NIT Calicut

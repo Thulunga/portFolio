@@ -26,7 +26,7 @@ export function Experience() {
         'Designed scalable Angular module architecture with RxJS-based state management',
         'Cross-functional frontend lead bridging Product, Design, and Backend - delivering WCAG-compliant interfaces on schedule',
         'Contributed to technical interviews - shaping hiring standards beyond individual contributor scope',
-        'MVP Nominee 2x Consecutive (2024 and 2025)',
+        'MVP Nominee 3x Consecutive (2024, 2025 and 2026)',
       ],
     },
     {
